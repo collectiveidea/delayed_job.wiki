@@ -4,7 +4,7 @@ Start by taking a look at this gem [capistrano3-delayed-job](https://github.com/
 
 Capistrano 3 has a different DSL for tasks. You won't be able to incorporate DJ tasks via `require 'delayed/recipes'` in your `deploy.rb` anymore, so don't try to adding it to your new `Capfile`.
 
-Instead, for a Rails project, save the following in `lib/capistrano/tasks` as `delayed_job.rake`.
+Instead, for a Rails project, save the following in `lib/capistrano/tasks` as `delayed_job.cap`.
 
 ```ruby
 namespace :delayed_job do
