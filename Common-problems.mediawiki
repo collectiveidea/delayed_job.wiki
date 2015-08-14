@@ -15,7 +15,7 @@
 # is your job's serialised error message too big to fit into delayed_jobs#last_error? This will crash the background task. You may mitigate by increasing the limit for that column.
 
 == No jobs are added in the database ==
-Assuming the delayed_job table is here, try to inspect the logs (log/developement.log). Do you use protection against mass assignment ? If yes, you should relax the rules for two fields :
+Assuming the delayed_job table is here, try to inspect the logs (log/development.log). Do you use protection against mass assignment ? If yes, you should relax the rules for two fields :
  ActiveRecord::Base.send(:attr_accessible, :priority)
  ActiveRecord::Base.send(:attr_accessible, :payload_object)
 Just like you probably did for the sessions, cf. http://railsforum.com/viewtopic.php?id=32634
