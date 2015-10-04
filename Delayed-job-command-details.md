@@ -22,3 +22,5 @@ Example :
     RAILS_ENV=production script/delayed_job -n 2 start
     RAILS_ENV=production script/delayed_job stop
 
+    ### For Rails 4 use bin/delayed_job
+
