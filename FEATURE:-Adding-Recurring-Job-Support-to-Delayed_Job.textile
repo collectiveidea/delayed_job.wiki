@@ -59,3 +59,4 @@ You can also check out "http://www.stonebranch.com":http://www.stonebranch.com f
 
 h3. Other Resources
 * dj_remixes "http://github.com/markbates/dj_remixes":http://github.com/markbates/dj_remixes While the documentation still needs a little work, this gem adds recurring job support to DJ in a really clean way. Plus, since it defines the 'run every' in the worker class, it can be adjusted to fit the situation programmatically, instead of just a rigid time interval. Currently though, the gem only supports ActiveRecord backends.
+* Delayed::Cron::Job "https://github.com/codez/delayed_cron_job":http://github.com/markbates/dj_remixes is an extension to Delayed::Job that allows you to set cron expressions for your jobs to run repeatedly.
