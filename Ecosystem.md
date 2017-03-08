@@ -8,7 +8,7 @@ No Longer Maintained for Rails >= 4.
 
 A Rails engine based frontend for Delayed Job.
 
-## [https://github.com/thebestday/delayed-web Delayed::Web for Delayed::Job]
+## [Delayed::Web for Delayed::Job](https://github.com/thebestday/delayed-web)
 
 A rails frontend for delayed job.
 
