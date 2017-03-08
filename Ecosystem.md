@@ -4,7 +4,13 @@ This is an addon for delayed_job designed to be used when you're using Heroku as
 
 ## [DJ Mon](https://github.com/akshayrawat/dj_mon)
 
+No Longer Maintained for Rails >= 4.
+
 A Rails engine based frontend for Delayed Job.
+
+## [https://github.com/thebestday/delayed-web Delayed::Web for Delayed::Job]
+
+A rails frontend for delayed job.
 
 ## [Delayed::Cron::Job](https://github.com/codez/delayed_cron_job)
 
