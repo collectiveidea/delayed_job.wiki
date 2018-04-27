@@ -1,4 +1,4 @@
-Delayed_job provides and ideal platform for providing support for distributed job scheduling, however it currently lacks a way for repeat or recurring jobs to run.  Adding support for recurring jobs will provide developers with several benefits:
+Delayed_job provides an ideal platform for providing support for distributed job scheduling, however it currently lacks a way for repeat or recurring jobs to run.  Adding support for recurring jobs will provide developers with several benefits:
   * Move 'cron' type operational configs into application code
   * Ensure redundancy by  allowing recurring jobs to run anywhere workers are running
   * Ensure recurring jobs don't run in multiple locations simultaneously (overlap)
