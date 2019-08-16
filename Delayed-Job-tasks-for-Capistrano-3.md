@@ -60,7 +60,7 @@ end
 Ensure you have a `shared/tmp/pids` folder.
 
 ```ruby
-set :linked_dirs, %w{tmp/pids}
+append :linked_dirs, "tmp/pids"
 ```
 
 You can still use these configuration options if you wish in your deploy.rb:
