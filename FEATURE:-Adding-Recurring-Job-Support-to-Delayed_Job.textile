@@ -12,8 +12,8 @@ Other distributed scheduling implementations
   * Quartz Scheduler (Java): "http://www.quartz-scheduler.org/":http://www.quartz-scheduler.org/
 
 There are at least two forks that add recurring job scheduling to delayed_job:
-  * "http://github.com/briandemant/delayed_job":http://github.com/briandemant/delayed_job 
-  * "http://github.com/terrbear/delayed_job":http://github.com/terrbear/delayed_job
+  * "http://github.com/briandemant/delayed_job":http://github.com/briandemant/delayed_job (not actively developed)
+  * "http://github.com/terrbear/delayed_job":http://github.com/terrbear/delayed_job (not actively developed)
 
 
 h3. Requirements: 
@@ -58,3 +58,4 @@ h4. Test Coverage
 h3. Other Resources
 * dj_remixes "http://github.com/markbates/dj_remixes":http://github.com/markbates/dj_remixes While the documentation still needs a little work, this gem adds recurring job support to DJ in a really clean way. Plus, since it defines the 'run every' in the worker class, it can be adjusted to fit the situation programmatically, instead of just a rigid time interval. Currently though, the gem only supports ActiveRecord backends.
 * Delayed::Cron::Job "https://github.com/codez/delayed_cron_job":https://github.com/codez/delayed_cron_job is an extension to Delayed::Job that allows you to set cron expressions for your jobs to run repeatedly.
+* delayed_job_recurring "https://github.com/amitree/delayed_job_recurring":https://github.com/amitree/delayed_job_recurring is an extension to Delayed::Job that allows you to define recurring jobs.
