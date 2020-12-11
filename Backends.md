@@ -4,10 +4,8 @@ delayed_job allows you to use whatever data store you want for the job queue. He
 * "DataMapper":https://github.com/collectiveidea/delayed_job_data_mapper
 * "IronMQ":https://github.com/iron-io/delayed_job_ironmq/tree/v3
 * "Mongoid":https://github.com/collectiveidea/delayed_job_mongoid
-* "MongoMapper":https://github.com/andrewtimberlake/delayed_job_mongo_mapper
 * "MongoMapper":https://github.com/thisduck/delayed_job_mongo_mapper (DJ 3.0+, MongoMapper 0.11.0+)
 * "MongoMapper":https://github.com/smtlaissezfaire/delayed_job_mongo_mapper (DJ 4.1+, MongoMapper >= 0.13.1)
-* "Redis":https://github.com/Viximo/delayed_job_redis (DJ 3.0+, experimental)
 * "NoBrainer":https://github.com/eilers/delayed_job_nobrainer (ORM for RethinkDB)
 
 h2. Implementing a new backend
