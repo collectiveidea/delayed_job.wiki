@@ -28,4 +28,4 @@ _These figures assume the job always runs on schedule at `run_at` and performs i
 |22|234,261s|1,151,513s (~13 days)|
 |23|279,846s|1,431,359s (~17 days)|
 |24|331,781s|1,763,140s (~20 days)|
-|25|Job permanently failed|-|
+|25|Job failed, is not rescheduled|-|
