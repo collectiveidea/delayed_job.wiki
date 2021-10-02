@@ -8,6 +8,6 @@ delayed_job allows you to use whatever data store you want for the job queue. He
 * "MongoMapper":https://github.com/smtlaissezfaire/delayed_job_mongo_mapper (DJ 4.1+, MongoMapper >= 0.13.1)
 * "NoBrainer":https://github.com/eilers/delayed_job_nobrainer (ORM for RethinkDB)
 
-h2. Implementing a new backend
+## Implementing a new backend
 
-It's really easy to make delayed_job work with your preferred data store. Just copy one of the existing ones, and implement @Delayed::Backend::[YourBackendName]::Job@.
+It's really easy to make delayed_job work with your preferred data store. Just copy one of the existing ones, and implement `Delayed::Backend::[YourBackendName]::Job`.
