@@ -2,7 +2,7 @@ By default, DelayedJob reschedules erroring jobs in 5 seconds + N ** 4, where N 
 
 _These figures assume the job always runs on schedule at `run_at` and performs in 0 seconds._
 
-|Number of failed attempts `N`|Delay for next (`N+1`) attempt `5s + N^4`|Cumulative delay (~approximation)|
+|Number of failed attempts `N`|Delay until next (`N+1`) attempt `5s + N^4`|Cumulative delay (~approximation)|
 |----------------------|-----|----------------|
 |1|6s|6s|
 |2|21s|27s|
