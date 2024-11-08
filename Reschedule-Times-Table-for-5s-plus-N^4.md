@@ -1,4 +1,4 @@
-By default, DelayedJob reschedules erroring jobs in 5 seconds + N ** 4, where N is the number of failed attempts.
+By default, DelayedJob reschedules erroring jobs in 5 seconds + N ** 4, where N is the number of failed attempts. This assumes you are using the default `DelayedJob.max_attempts = 25` (which is a large assumption, check your app's config).
 
 _These figures assume the job always runs on schedule at `run_at` and performs in 0 seconds._
 
