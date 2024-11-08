@@ -1,6 +1,6 @@
-By default, DelayedJob reschedules erroring jobs in 5 seconds + N ** 4, where N is the number of failed attempts. This assumes you are using the default `DelayedJob.max_attempts = 25` which is why the table says the job is not rescheduled for `N=25` (check your app's `DelayedJob.max_attempts` as it may be different).
+By default, DelayedJob reschedules erroring jobs in 5 seconds + N ** 4, where N is the number of failed attempts.
 
-_These figures assume the job always runs on schedule at `run_at` and performs in 0 seconds._
+_These figures assume: 1) the job always runs on schedule at `run_at` and performs in 0 seconds. 2) your app has the default `DelayedJob.max_attempts = 25` which is why the table says the job is not rescheduled for `N=25` (check your app's `DelayedJob.max_attempts` as it may be different)._
 
 |Number of failed attempts `N`|Delay until next (`N+1`) attempt `5s + N^4`|Cumulative delay after 1st attempt (~approximation)|
 |----------------------|-----|----------------|
