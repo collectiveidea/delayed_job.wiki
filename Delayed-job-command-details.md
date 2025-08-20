@@ -9,6 +9,7 @@ Here is the command line detailed help :
         --max-priority N             Maximum priority of jobs to run.
     -n, --number_of_workers=workers  Number of unique workers to spawn
         --pid-dir=DIR                Specifies an alternate directory in which to store the process ids.
+        --log-dir=DIR                Specifies an alternate directory in which to store the delayed_job log.
     -i, --identifier=n               A numeric identifier for the worker.
     -m, --monitor                    Start monitor process.
         --sleep-delay N              Amount of time to sleep when no jobs are found
@@ -16,7 +17,10 @@ Here is the command line detailed help :
     -p, --prefix NAME                String to be prefixed to worker process names
         --queues=queues              Specify which queue DJ must look up for jobs
         --queue=queue                Specify which queue DJ must look up for jobs
+        --pool=queue1[,queue2][:worker_count]
+                                     Specify queues and number of workers for a worker pool
         --exit-on-complete           Exit when no more jobs are available to run. This will exit if all jobs are scheduled to run in the future.
+        --daemon-options a, b, c     options to be passed through to daemons gem
 
 Example :
 
