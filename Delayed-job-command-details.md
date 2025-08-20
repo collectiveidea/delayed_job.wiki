@@ -2,7 +2,7 @@ To setup this command, see the ["Running Jobs" section of the README](https://gi
 
 Here is the command line detailed help :
 
-    Usage: script/delayed_job [options] start|stop|restart|run
+    Usage: bin/delayed_job [options] start|stop|restart|run
     -h, --help                       Show this message
     -e, --environment=NAME           Specifies the environment to run this delayed jobs under (test/development/production).
         --min-priority N             Minimum priority of jobs to run.
@@ -21,8 +21,8 @@ Here is the command line detailed help :
 Example :
 
     # Runs two workers in separate processes.
-    RAILS_ENV=production script/delayed_job -n 2 start
-    RAILS_ENV=production script/delayed_job stop
+    RAILS_ENV=production bin/delayed_job -n 2 start
+    RAILS_ENV=production bin/delayed_job stop
 
-    ### For Rails 4 use bin/delayed_job
+    ### For Rails 3 or earlier use script/delayed_job
 
