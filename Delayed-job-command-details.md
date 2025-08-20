@@ -1,3 +1,5 @@
+To setup this command, see the ["Running Jobs" section of the README](https://github.com/collectiveidea/delayed_job?tab=readme-ov-file#running-jobs).
+
 Here is the command line detailed help :
 
     Usage: script/delayed_job [options] start|stop|restart|run
