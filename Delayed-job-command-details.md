@@ -22,7 +22,10 @@ Example :
 
     ### For Rails 3 or earlier use script/delayed_job
 
-    # Runs two workers in separate processes.
+    # Runs worker in foreground
+    RAILS_ENV=production script/delayed_job run
+
+    # Runs two workers in separate background processes.
     RAILS_ENV=production script/delayed_job -n 2 start
     RAILS_ENV=production script/delayed_job stop
 
