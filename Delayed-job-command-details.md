@@ -2,7 +2,7 @@ To setup this command, see the ["Running Jobs" section of the README](https://gi
 
 Here is the command line detailed help :
 
-    Usage: bin/delayed_job [options] start|stop|restart|run
+    Usage: bin/delayed_job [options] start|stop|restart|run|status
     -h, --help                       Show this message
     -e, --environment=NAME           Specifies the environment to run this delayed jobs under (test/development/production).
         --min-priority N             Minimum priority of jobs to run.
